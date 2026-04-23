@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.dark, .dark *));
+html.dark {
+  background-color: #020617;
+}
+
+html.light {
+  background-color: #f8fafc;
+}
